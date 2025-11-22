@@ -1,0 +1,326 @@
+timestamp,source,event,user,src_ip,dst_ip,method,uri,status,bytes,package,version,arch,raw
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T09:51:22.306563+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:51:22.307427+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:51:28.744069+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T09:51:37.838619+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt upgrade
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:51:37.839563+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:57:17.746393+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T09:57:20.617075+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:57:20.621407+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:57:24.928188+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T09:58:06.145216+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install apache2 mysql-server php libapache2-mod-php php-mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:58:06.148169+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T09:59:02.835934+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:00:48.916664+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install tightvnc
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:00:48.932996+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:00:49.371914+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:00:55.947915+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install tightvnc-server
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:00:55.949728+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:00:56.393218+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:01:30.083831+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:01:30.084811+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:01:33.326540+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:02:04.842983+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install xfce4 xfce4-goodies tightvncserver
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:02:04.844017+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:02:41.454714+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:06:35.408942+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/nano /etc/systemd/system/vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:06:35.415685+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:12.510096+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:10:24.619926+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:24.621477+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:24.897067+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:10:37.450956+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl enable vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:37.466904+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:37.773226+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:10:43.549255+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl start vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:43.550268+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:43.706706+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:10:52.235461+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl start vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:52.236261+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:52.389292+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:10:56.836797+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl status vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:10:56.839748+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:12:00.674361+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:12:06.441864+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/nano /etc/systemd/system/vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:12:06.456472+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:14:09.496066+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:15:10.607161+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/bin/nano /etc/systemd/system/vncserver.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:15:10.608540+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:15:17.864935+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:24:46.618444+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:24:46.635709+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:24:54.640005+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:27:58.738717+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --wait=1 --limit-rate=500k 192.168.1.64
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:27:58.739872+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:28:05.597375+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:28:19.991428+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/rm -rf 192.168.1.64
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:28:19.992630+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:28:20.002601+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:31:10.444090+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --wait=1 --limit-rate=500k replit.com
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:31:10.453381+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:37:31.702578+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:47:00.613828+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/rm index.html
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:00.619088+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:00.635526+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:47:19.078143+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/cp -rf replit.com/about.html replit.com/ai.html replit.com/brandkit.html replit.com/builds replit.com/builds.html replit.com/careers.html replit.com/cdn-cgi replit.com/cloud-development-environment.html replit.com/collaboration.html replit.com/commercial-agreement.html replit.com/community.html replit.com/comparison.html replit.com/customers replit.com/customers.html replit.com/deployments.html replit.com/dpa.html replit.com/enterprise.html replit.com/gallery replit.com/gallery.html replit.com/github.html replit.com/guides.html replit.com/help.html replit.com/index.html replit.com/interview-process.html replit.com/languages replit.com/languages.html replit.com/login.html replit.com/mobile.html replit.com/news replit.com/news.html replit.com/partnerships.html replit.com/pricing.html replit.com/privacy-policy.html replit.com/products replit.com/public replit.com/robots.txt
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:47:19.119035+03:00 dev-onoai sudo:      dev : (command continued) replit.com/site replit.com/subprocessors.html replit.com/teams-agreement.html replit.com/teams.html replit.com/templates.html replit.com/terms-of-service.html replit.com/~?upgrade=1.html replit.com/usecases .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:19.120887+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:19.130197+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:47:52.233664+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/cp /home/dev/Downloads/login.php .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:52.234614+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:47:52.238669+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:48:05.378696+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/cp /home/dev/Downloads/index.html .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:05.387173+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:05.403131+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:48:17.698529+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/cp /home/dev/Downloads/robots.txt .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:17.699590+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:17.711240+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:48:33.628108+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/cp /home/dev/Downloads/upload.php .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:33.629031+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:48:33.640860+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:50:04.266604+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:04.267643+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:05.450773+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:50:12.867486+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install php-mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:12.904967+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:14.001501+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:50:30.444594+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install libapache2-mod-php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:30.445482+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:50:31.453089+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:53:29.961821+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/mkdir uploads
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:53:29.982050+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:53:29.982261+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:53:40.873751+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/chmod 777 uploads/
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:53:40.874608+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:53:40.910729+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:55:37.889734+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/apache2/error.log
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:55:37.912033+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:56:02.265711+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:56:24.305498+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/systemctl restart apache2
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:56:24.306729+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:56:24.513602+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T10:58:15.368806+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T10:58:15.396708+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:01:50.529471+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:02:21.679562+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/nano login.php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:02:21.680596+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:02:53.069210+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:02:58.791038+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/systemctl restart apache2
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:02:58.792191+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:02:59.070200+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:03:24.163372+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/nano login.php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:03:24.187535+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:05:04.916106+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:05:07.379516+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/systemctl restart apache2
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:05:07.380407+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:05:07.597040+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:05:46.717261+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:05:46.718096+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:16:47.285377+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:16:53.993870+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/systemctl restart apache2
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:16:53.994836+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:16:54.220896+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:17:27.796410+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/apache2/error.log
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:17:27.798485+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:18:21.012740+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:18:30.435034+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:18:30.447323+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:20:38.148937+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:20:40.967183+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/apache2/error.log
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:20:40.967833+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:21:01.598753+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:21:52.622173+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:21:52.630696+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:23:00.262140+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/cat /var/www/html/login.php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:23:00.263168+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:23:00.275006+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:32:36.148473+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:35:40.088155+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:35:40.118948+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:55:31.586382+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T11:57:25.003862+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/apt install wireshark
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:57:25.004319+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T11:58:34.063440+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:17:59.796524+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:17:59.797630+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:18:00.226173+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:18:17.279176+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:18:17.284101+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:18:18.228927+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:18:23.367455+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:18:23.368743+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:21:13.722815+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:21:15.220908+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/mysql
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:21:15.222074+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:28:03.133848+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:29:30.365274+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/nano /var/www/html/login.php
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:29:30.366297+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:29:51.730981+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:31:05.386367+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/wireshark
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:31:05.397658+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:31:58.535442+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:31:58.549073+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:32:02.631740+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:38:20.013345+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/ls /var/www/html/
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:20.027894+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:20.030032+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:38:30.431799+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/ls -l /var/www/html/uploads
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:30.432670+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:30.455713+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T12:38:39.828725+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/ls -la /var/www/html/uploads
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:39.829563+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T12:38:39.840901+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:12:58.804476+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:12:58.838199+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:13:08.093753+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:15:02.116954+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install nc-traditional
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:02.118533+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:02.720214+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:15:24.097332+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install netcat-traditional
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:24.112136+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:28.366178+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:15:38.019477+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt updat
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:38.020405+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:38.067785+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:15:40.339433+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:40.340403+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:15:44.881735+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:16:23.306584+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/update-alternatives --config nc
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:16:23.307583+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:16:33.166246+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:18:12.107641+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install vim -y
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:18:12.108383+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:18:22.313881+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:18:33.335711+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install zip rar -y
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:18:33.336890+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:18:38.566024+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:19:02.277399+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt install htop -y
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:19:02.278521+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:19:06.990812+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:32:00.790526+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:32:00.795510+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:32:07.714843+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:36:06.593497+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Documents/SESSIONS ; USER=root ; COMMAND=/usr/bin/cp ../../Downloads/Session1-Just_Doing_My_Job.pcapng ../../Downloads/Session1-me_just_Work.pcap .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:36:06.608099+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:36:14.339374+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:37:56.998910+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Documents/SESSIONS ; USER=root ; COMMAND=/usr/bin/chown dev:dev Session1-me_just_Work.pcap
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:37:57.015691+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:37:57.028730+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:38:05.863536+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Documents/SESSIONS ; USER=root ; COMMAND=/usr/bin/chown dev:dev Session1-Just_Doing_My_Job.pcapng
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:38:05.864859+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:38:05.872955+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:38:30.512803+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:38:52.712626+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Documents/SESSIONS ; USER=root ; COMMAND=/usr/sbin/reboot
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:38:52.720748+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:38:52.806208+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:41:49.346748+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/sbin/dhclient
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:41:49.348697+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:41:53.281621+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:43:09.519929+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/wireshark
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:43:09.521413+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:53:11.800833+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:53:11.810186+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:53:15.510600+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:54:35.073057+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/nano /var/www/html/robots.txt
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:54:35.074306+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:55:24.426234+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T13:55:32.652559+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/cat /var/www/html/robots.txt
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:55:32.662970+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T13:55:32.663988+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:06:06.266825+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/chown dev:dev Session2-Yet_Just_Doing_My_Job.pcapng
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:06:06.283005+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:06:06.284889+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:06:16.260359+03:00 dev-onoai sudo:      dev : TTY=pts/2 ; PWD=/home/dev/Downloads ; USER=root ; COMMAND=/usr/bin/chown dev:dev Session2-Yet_me_just_Work.pcap
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:06:16.260593+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:06:16.260638+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:08:51.336490+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:11:09.068617+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents/PCAPS ; USER=root ; COMMAND=/usr/bin/cp /var/log/apache2/access.log .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:09.081945+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:09.091866+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:11:17.229425+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents/PCAPS ; USER=root ; COMMAND=/usr/bin/cp /var/log/apache2/error.log .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:17.243681+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:17.260528+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:11:33.307688+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents/PCAPS ; USER=root ; COMMAND=/usr/bin/chown dev:dev access.log
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:33.308718+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:33.327170+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:11:37.381971+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents/PCAPS ; USER=root ; COMMAND=/usr/bin/chown dev:dev error.log
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:37.382246+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:11:37.384053+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:12:31.893654+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents/PCAPS ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 82
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:12:31.895768+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:15:25.594608+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:15:53.143351+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:15:53.143816+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:16:00.680790+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:16:37.913622+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install virtualbox-guest-additions-iso
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:16:37.934823+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:17:19.665092+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/lib/linuxmint/mintUpdate/dpkg_lock_check.sh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:17:19.677466+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:17:19.894232+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:17:28.680134+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:18:49.915108+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/lib/linuxmint/mintUpdate/dpkg_lock_check.sh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:18:49.916898+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:18:49.962423+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:19:44.589788+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:19:44.590559+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:19:48.090731+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T15:20:20.009857+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/lib/linuxmint/mintUpdate/dpkg_lock_check.sh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:20:20.010545+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T15:20:20.053268+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:35:11.220269+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt update
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:35:11.238434+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:35:22.952454+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:35:39.241949+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/apt install openssh-server
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:35:39.243251+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:35:54.797950+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:36:39.096106+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/lib/linuxmint/mintUpdate/dpkg_lock_check.sh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:36:39.096881+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:36:39.145543+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:36:47.167339+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:36:47.167477+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:36:47.180349+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:37:02.207848+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/sbin/ufw allow ssh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:37:02.209596+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:37:02.414297+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:37:11.838596+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/sbin/ufw reload
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:37:11.839348+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:37:11.923337+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsshd[4364]:,auth.log,SUCCESS_LOGIN,dev,192.168.1.170,,,,,,,,2025-08-30T20:38:07.079229+03:00 dev-onoai sshd[4364]: Accepted password for dev from 192.168.1.170 port 51049 ssh2
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:38:32.753973+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:38:32.754747+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:38:32.834346+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:45:09.151896+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:45:09.159276+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:45:11.380136+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:46:09.125447+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:46:09.137420+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:46:11.441159+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:52:01.125626+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:52:01.126498+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:52:01.496403+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-30T20:52:18.014053+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/systemctl enable vncserver@1.service
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:52:18.014808+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-30T20:52:18.042101+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T15:50:24.999895+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/home/dev/Documents ; USER=root ; COMMAND=/usr/sbin/dhclient
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:50:25.006879+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:50:47.765678+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T15:54:47.057329+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:54:47.064501+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:54:48.744996+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T15:55:47.037750+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:55:47.044855+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T15:55:48.279134+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T19:24:17.554308+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:24:17.569299+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:24:25.687368+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T19:25:17.517593+03:00 dev-onoai sudo:      dev : PWD=/home/dev ; USER=root ; COMMAND=/usr/bin/mint-refresh-cache
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:25:17.522647+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:25:25.387552+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T19:26:35.962092+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/media/dev/USB STICK ; USER=root ; COMMAND=/usr/bin/cp -rf /home/dev/.bash_history .
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:26:35.963090+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:26:36.151961+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T19:27:01.122250+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/media/dev/USB STICK ; USER=root ; COMMAND=/usr/bin/cp -rf /home/dev/.bash_history /home/dev/Documents/PCAPS/
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:27:01.125862+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:27:01.131740+03:00 dev-onoai sudo: pam_unix(sudo:session): session closed for user root
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,dev,,,,,,,,,,2025-08-31T19:27:45.966001+03:00 dev-onoai sudo:      dev : TTY=pts/0 ; PWD=/media/dev/USB STICK ; USER=root ; COMMAND=/usr/bin/su
+2025-00-dev-onoaiTsudo:,auth.log,SUDO,pam_unix(sudo:session),,,,,,,,,,2025-08-31T19:27:45.966857+03:00 dev-onoai sudo: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1000)

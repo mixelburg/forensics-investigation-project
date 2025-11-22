@@ -1,0 +1,55 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+sll                                      frames:200511 bytes:971955304
+  ip                                     frames:200474 bytes:971948925
+    tcp                                  frames:147181 bytes:933586541
+      tls                                frames:67592 bytes:901467749
+        tcp.segments                     frames:27847 bytes:829115052
+          tls                            frames:27041 bytes:824709174
+      http                               frames:285 bytes:637951
+        xml                              frames:4 bytes:2096
+        data-text-lines                  frames:86 bytes:114421
+          tcp.segments                   frames:4 bytes:66248
+        ocsp                             frames:6 bytes:4052
+        mime_multipart                   frames:4 bytes:42114
+        urlencoded-form                  frames:3 bytes:3613
+        media                            frames:14 bytes:281567
+          tcp.segments                   frames:14 bytes:281567
+        http                             frames:5 bytes:32178
+          http                           frames:5 bytes:32178
+            http                         frames:4 bytes:31368
+              http                       frames:2 bytes:2605
+                http                     frames:1 bytes:1292
+                  http                   frames:1 bytes:1292
+                    http                 frames:1 bytes:1292
+        tcp.segments                     frames:9 bytes:52452
+          http                           frames:2 bytes:31339
+    udp                                  frames:53157 bytes:38322271
+      dns                                frames:11584 bytes:1525000
+      quic                               frames:41499 bytes:36782931
+        quic                             frames:2389 bytes:2100125
+          quic                           frames:521 bytes:492384
+        _ws.malformed                    frames:10 bytes:12960
+      ntp                                frames:4 bytes:368
+      mdns                               frames:16 bytes:3640
+      data                               frames:3 bytes:1953
+      nbns                               frames:32 bytes:3512
+      nbdgm                              frames:19 bytes:4867
+        smb                              frames:19 bytes:4867
+          mailslot                       frames:19 bytes:4867
+            browser                      frames:19 bytes:4867
+    icmp                                 frames:127 bytes:39609
+      quic                               frames:127 bytes:39609
+    igmp                                 frames:9 bytes:504
+  arp                                    frames:2 bytes:106
+  ipv6                                   frames:35 bytes:6273
+    tcp                                  frames:14 bytes:1436
+      http                               frames:2 bytes:388
+    icmpv6                               frames:10 bytes:892
+    udp                                  frames:11 bytes:3945
+      mdns                               frames:8 bytes:1932
+      data                               frames:3 bytes:2013
+===================================================================

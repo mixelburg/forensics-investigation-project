@@ -1,0 +1,103 @@
+ACCESS LOG ANALYSIS SUMMARY
+Input: ../temp/parsed/access_events.csv
+Output Dir: ../temp/analysis
+Total Requests: 92189
+Hotspot Threshold: 20
+Spike Factor: 2.5
+Average Requests/Minute: 1355.72
+Spike Threshold: 3389.30
+
+== Top Status Codes ==
+  404: 91360
+  200: 671
+  400: 81
+  301: 36
+  500: 12
+  403: 8
+  501: 7
+  405: 3
+  0: 3
+  'server')::html: 2
+  417: 1
+  10966: 1
+  monitor: 1
+  2345: 1
+  concat((select%20(select%20concat(session_id))%20FROM%20jml_session%20LIMIT%200: 1
+  quality=80: 1
+
+== Minute Spikes ==
+  2025-08-30T14:27: 14020 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:29: 13957 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:28: 13945 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:26: 13903 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:25: 13446 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:24: 8191 (avg 1355.72 thr 3389.30)
+  2025-08-30T14:30: 6005 (avg 1355.72 thr 3389.30)
+
+== Suspicious URIs ==
+  /login.php: 161
+  /uploads/data.sql.php: 7
+  /index.php: 6
+  /admin/: 5
+  /test.php: 4
+  /install.php: 4
+  /moadmin.php: 4
+  /phpmoadmin/moadmin.php: 4
+  /wu-moadmin/moadmin.php: 4
+  /moadmin/moadmin.php: 4
+  /wu-moadmin.php: 4
+  /phpmoadmin/wu-moadmin.php: 4
+  /wu-moadmin/wu-moadmin.php: 4
+  /moadmin/wu-moadmin.php: 4
+  /signup.php: 3
+  /database.sql: 3
+  /info.php: 3
+  /index.asp: 2
+  /login.asp: 2
+  /index.cgi: 2
+
+== Suspicious User-Agents ==
+  DirBuster-1.0-RC1 (http://www.owasp.org/index.php/Category:OWASP_DirBuster_Project): 83459
+  Mozilla/5.0 (Hydra): 128
+
+== Rare User-Agents ==
+  (none)
+
+== Top IPs ==
+  192.168.1.173: 91660
+  127.0.0.1: 318
+  192.168.1.170: 76
+  192.168.1.100: 65
+  192.168.1.28: 37
+  ::1: 20
+  192.168.1.190: 13
+
+== Hotspot IP+URI ==
+  127.0.0.1 /_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/index.json: 30
+  127.0.0.1 /_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/pricing.json?slug=pricing: 30
+  127.0.0.1 /_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/careers.json?slug=careers: 29
+  127.0.0.1 /_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/teams.json?slug=teams: 39
+  127.0.0.1 /login.php: 22
+  ::1 *: 20
+  192.168.1.173 /: 115
+  192.168.1.173 /login.php: 136
+
+== Method Distribution ==
+  HEAD: 83184
+  GET: 8841
+  POST: 131
+  OPTIONS: 23
+  TRACE: 2
+  TRACK: 2
+  PUT: 1
+  VZMEOPJL: 1
+  DEBUG: 1
+  PROPFIND: 1
+  INDEX: 1
+  SEARCH: 1
+
+Notes:
+  - Hotspots may indicate enumeration, scraping, or exploitation attempts.
+  - Minute spikes could correlate with automated scans or DoS bursts.
+  - Suspicious URIs reflect common probing of admin, backup, or config endpoints.
+  - Rare UAs sometimes represent custom tools/scripts.

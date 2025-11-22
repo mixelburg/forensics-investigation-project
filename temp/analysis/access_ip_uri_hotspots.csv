@@ -1,0 +1,9 @@
+ip,uri,count
+192.168.1.173,/login.php,136
+192.168.1.173,/,115
+127.0.0.1,/_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/teams.json?slug=teams,39
+127.0.0.1,/_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/index.json,30
+127.0.0.1,/_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/pricing.json?slug=pricing,30
+127.0.0.1,/_next/data/replit.com--K--aMq9k8pUaSS05W-RYS/careers.json?slug=careers,29
+127.0.0.1,/login.php,22
+::1,*,20

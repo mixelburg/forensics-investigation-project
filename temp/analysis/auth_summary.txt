@@ -1,0 +1,19 @@
+AUTH LOG ANALYSIS SUMMARY
+Input: ../temp/parsed/auth_events.csv
+Output Dir: ../temp/analysis
+Total Events: 324
+Total Failed Logins: 0
+Total Successful Logins: 0
+Fail Threshold: 5
+
+== Brute Force Candidates ==
+  (none) - no FAILED_LOGIN events observed in log; brute force attempts absent or not recorded.
+
+== Successful Remote Logins ==
+  (none)
+
+== Top Failed (user,ip,count) ==
+
+== Sudo Usage Counts ==
+  pam_unix(sudo:session): 215
+  dev: 109

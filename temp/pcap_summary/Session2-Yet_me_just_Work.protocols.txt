@@ -1,0 +1,55 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+sll                                      frames:343051 bytes:178880891
+  ipv6                                   frames:6236 bytes:1150720
+    tcp                                  frames:515 bytes:51428
+      http                               frames:26 bytes:5044
+    icmpv6                               frames:4994 bytes:734168
+    udp                                  frames:727 bytes:365124
+      mdns                               frames:573 bytes:171165
+      quic                               frames:145 bytes:187920
+        quic                             frames:145 bytes:187920
+      data                               frames:9 bytes:6039
+  ip                                     frames:336576 bytes:177716667
+    udp                                  frames:4228 bytes:826935
+      mdns                               frames:639 bytes:171747
+      nbns                               frames:79 bytes:8506
+      nbdgm                              frames:46 bytes:12052
+        smb                              frames:46 bytes:12052
+          mailslot                       frames:46 bytes:12052
+            browser                      frames:46 bytes:12052
+      dns                                frames:3068 bytes:398870
+      quic                               frames:357 bytes:224773
+        quic                             frames:99 bytes:99403
+          quic                           frames:26 bytes:23512
+        _ws.malformed                    frames:1 bytes:1296
+      ntp                                frames:14 bytes:1288
+      dhcp                               frames:22 bytes:7746
+      data                               frames:3 bytes:1953
+    tcp                                  frames:330153 bytes:176751822
+      tls                                frames:54745 bytes:77120483
+        tcp.segments                     frames:194 bytes:1736414
+          tls                            frames:142 bytes:1675420
+      http                               frames:184130 bytes:50158456
+        data-text-lines                  frames:8802 bytes:5930553
+          tcp.segments                   frames:176 bytes:986343
+        image-gif                        frames:10 bytes:5543
+        xml                              frames:3 bytes:2161
+        urlencoded-form                  frames:120 bytes:45255
+        tcp.segments                     frames:9 bytes:11919
+        http                             frames:1 bytes:297
+        media                            frames:33 bytes:64487
+          tcp.segments                   frames:31 bytes:52632
+        png                              frames:1 bytes:1664
+        json                             frames:4 bytes:5698
+        mime_multipart                   frames:2 bytes:4251
+      data                               frames:3 bytes:186
+    igmp                                 frames:130 bytes:7752
+    icmp                                 frames:845 bytes:54422
+    sctp                                 frames:16 bytes:1088
+  arp                                    frames:238 bytes:13442
+  data                                   frames:1 bytes:62
+===================================================================

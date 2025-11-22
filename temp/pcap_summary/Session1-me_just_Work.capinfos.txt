@@ -1,0 +1,27 @@
+File name:           ../input/PCAPS/Session1-me_just_Work.pcap
+File type:           Wireshark/tcpdump/... - pcap
+File encapsulation:  Linux cooked-mode capture v1
+File timestamp precision:  microseconds (6)
+Packet size limit:   file hdr: 262144 bytes
+Number of packets:   200 k
+File size:           975 MB
+Data size:           971 MB
+Capture duration:    3703.144332 seconds
+First packet time:   2025-08-30 12:31:40.971753
+Last packet time:    2025-08-30 13:33:24.116085
+Data byte rate:      262 kBps
+Data bit rate:       2099 kbps
+Average packet size: 4847.39 bytes
+Average packet rate: 54 packets/s
+SHA256:              cfee51abf8b275aa8d6baf037563c651e5f5c68e19d96c54d008d6f6d35a13f2
+RIPEMD160:           825156da425fdd736dd507f560ba821b59df23b6
+SHA1:                caec46a28d1787c15506895464e89c763e0a6031
+Strict time order:   False
+Number of interfaces in file: 1
+Interface #0 info:
+                     Encapsulation = Linux cooked-mode capture v1 (25 - linux-sll)
+                     Capture length = 262144
+                     Time precision = microseconds (6)
+                     Time ticks per second = 1000000
+                     Number of stat entries = 0
+                     Number of packets = 200511

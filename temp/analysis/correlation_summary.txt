@@ -1,0 +1,9 @@
+CORRELATION SUMMARY
+Timeline: ../temp/timeline.csv
+Suspicious IP Count: 3
+Events Extracted: 91998
+
+Suspicious IPs:
+  127.0.0.1
+  192.168.1.173
+  ::1
